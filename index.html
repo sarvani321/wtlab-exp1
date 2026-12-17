@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lendi CSE Department</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Lendi Institute of Engineering and Technology</h1>
+        <h2>Department of Computer Science and Engineering</h2>
+        <p>Welcome to the CSE Department</p>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#courses">Courses</a> |
+            <a href="#timetable">Timetable</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Our Department</h2>
+
+            <p>
+                The <b>Computer Science and Engineering</b> department
+                provides quality education in computer science.
+            </p>
+
+            <p>
+                Our department encourages <i>innovation and creativity</i>
+                among students.
+            </p>
+
+            <p>
+                We provide <u>excellent learning opportunities</u>
+                for students.
+            </p>
+
+           
+
+           
+            <img src="logo.jpg" alt="Lendi College Campus" width="400">
+
+            <p>
+                Visit our college website:
+                <a href="https://www.lendi.org" target="_blank">
+                    Lendi Official Website
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>Courses Offered</h2>
+
+            <h3>Ordered List - Subjects</h3>
+            <ol>
+                <li>Java Programming</li>
+                <li>Python Programming</li>
+                <li>Database Management Systems</li>
+                <li>Computer Networks</li>
+            </ol>
+
+            <h3>Unordered List - Technologies</h3>
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>C Programming</li>
+                    </ul>
+                </li>
+                <li>Web Technologies</li>
+                <li>Database Technologies</li>
+            </ul>
+
+            <h3>Description List - Departments</h3>
+            <dl>
+                <dt><b>CSE</b></dt>
+                <dd>Computer Science and Engineering</dd>
+
+                <dt><b>ECE</b></dt>
+                <dd>Electronics and Communication Engineering</dd>
+
+                <dt><b>EEE</b></dt>
+                <dd>Electrical and Electronics Engineering</dd>
+
+                <dt><b>IT</b></dt>
+                <dd>Information Technology</dd>
+            </dl>
+        </section>
+
+        <hr>
+
+        <!-- Timetable Section -->
+        <section id="timetable">
+            <h2>Class Timetable</h2>
+
+            <table border="1" cellpadding="10">
+                <caption><b>CSE Weekly Timetable</b></caption>
+
+                <tr>
+                    <th>Day</th>
+                    <th>9:00 - 10:00</th>
+                    <th>10:00 - 11:00</th>
+                    <th>11:00 - 12:00</th>
+                    <th>12:00 - 1:00</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>Java</td>
+                    <td>DBMS</td>
+                    <td rowspan="2">Project Work</td>
+                    <td>CN</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Python</td>
+                    <td>OS</td>
+                    <td>Java Lab</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>DBMS</td>
+                    <td>Java</td>
+                    <td>CN</td>
+                    <td>OS</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td colspan="2">Seminar and Library</td>
+                    <td>Python</td>
+                    <td>DBMS</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>CN</td>
+                    <td>OS</td>
+                    <td>Java</td>
+                    <td>Python</td>
+                </tr>
+
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Student Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="Male">
+                Male
+                <input type="radio" name="gender" value="Female">
+                Female
+                <br><br>
+
+                <label>Interests:</label>
+                <input type="checkbox" name="interest" value="Coding">
+                Coding
+                <input type="checkbox" name="interest" value="Sports">
+                Sports
+                <br><br>
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Select Course</option>
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                </select>
+                <br><br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message"
+                    rows="5" cols="30"></textarea>
+                <br><br>
+
+                <input type="submit" value="Send">
+                <input type="reset" value="Clear">
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Lendi Institute of Engineering and Technology</p>
+        <p>Department of Computer Science and Engineering</p>
+        <a href="https://validator.w3.org/" target="_blank">
+            Validate HTML
+        </a>
+    </footer>
+
+</body>
+</html>
